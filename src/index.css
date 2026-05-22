@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sevillana&display=swap');
+
+
+
+
+@import "tailwindcss";
+body {
+  background-color: wheat;
+  
+}
+@theme {
+  --font-savate: "savate", sans-serif;
+  
+  --font-Michroma : 'Michroma', sans-serif;
+
+  --font-sevillana : 'Sevillana', sans-serif;
+
+} 
+@creative-section {
+  font-savate: var(--font-savate);
+}
